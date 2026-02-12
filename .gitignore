@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+*.js
+!*.config.js
+*.d.ts
+*.map
+.DS_Store
